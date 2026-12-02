@@ -1925,7 +1925,6 @@ const nouns = [
     "Panther",
     "Pants",
     "Paper",
-    "Parfume",
     "Park",
     "Parrot",
     "Pasta",
@@ -2404,7 +2403,7 @@ const logicPuzzles = [
             "Honestants always speak the truth",
             "Swindlecants always lie"
         ],
-        conclusion: "Are they both liers? (who are they?)"
+        conclusion: "Are they both liars? (who are they?)"
     },
     {
         category: "Logic",
@@ -2424,7 +2423,7 @@ const logicPuzzles = [
             "A man accused of a crime hired an attorney",
             "Statements from that attorney are always true",
             "The following exchange took place",
-            "Prosecutor: If the accused commited the crime, then he had an accomplice",
+            "Prosecutor: If the accused committed the crime, then he had an accomplice",
             "Defender: That's not true!"
         ],
         conclusion: "Did the attorney help his client?"
@@ -2439,7 +2438,7 @@ const logicPuzzles = [
             "You are accused of a crime and brought before the court",
             "You are allowed to speak only one sentence in your defense",
             "If you were a liar, and you were innocent",
-            "And it is a fact that a liar commited the crime",
+            "And it is a fact that a liar committed the crime",
         ],
         conclusion: "Is there anything you can say to save yourself?"
     },
