@@ -247,7 +247,7 @@ button:not(:disabled):hover {
 .timer__bar {
     background-color: #2bdef9;
     height: 20px;
-    transition: width .25s ease;
+    transition: width .5s ease;
 }
 
 .inline-input__outer {
