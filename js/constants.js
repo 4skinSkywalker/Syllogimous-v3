@@ -2,13 +2,6 @@
 const localKey = "sllgms-v3";
 
 let savedata = {
-    // Telemetry
-    "user": {
-        "alreadyPrompted": false,
-        "telemetry": false,
-        "sex": null,
-        "age": null
-    },
     // State
     "premises": 2,
     "score": 0,

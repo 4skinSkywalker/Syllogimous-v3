@@ -573,8 +573,7 @@ button:not(:disabled):hover {
 }
 
 label.open[for="offcanvas-settings"],
-label.open[for="offcanvas-history"],
-label.open[for="offcanvas-user"] {
+label.open[for="offcanvas-history"] {
     background-color: #0009;
     color: #abf4ff;
     cursor: pointer;
@@ -599,22 +598,11 @@ label.open[for="offcanvas-history"] {
     transform: rotateZ(-90deg) translateY(-3rem);
 }
 
-label.open[for="offcanvas-user"] {
-    left: 0;
-    bottom: 0;
-    transform-origin: bottom left;
-    transform: rotateZ(-90deg) translateY(3rem);
-}
-
 label.open[for="offcanvas-settings"]:hover {
     text-shadow: 0px 0px 5px #affa;
 }
 
 label.open[for="offcanvas-history"]:hover {
-    text-shadow: 0px 0px 5px #affa;
-}
-
-label.open[for="offcanvas-user"]:hover {
     text-shadow: 0px 0px 5px #affa;
 }
 
@@ -624,11 +612,6 @@ label.open[for="offcanvas-user"]:hover {
 }
 
 #offcanvas-history:checked + .offcanvas {
-    box-shadow: 0 0 0 9999px #000c;
-    transform: translateX(0);
-}
-
-#offcanvas-user:checked + .offcanvas {
     box-shadow: 0 0 0 9999px #000c;
     transform: translateX(0);
 }
