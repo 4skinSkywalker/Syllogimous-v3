@@ -284,7 +284,7 @@ function init() {
     else
         symbols = [...strings];
 
-    correctlyAnsweredEl.innerText = savedata.score;
+    correctlyAnsweredEl.innerText = savedata.questions.filter(q => q.answerUser === q.isValid).length;
     nextLevelEl.innerText = savedata.questions.length;
 
     const analogyEnable = [
