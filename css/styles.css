@@ -587,15 +587,11 @@ label.open[for="offcanvas-history"] {
 label.open[for="offcanvas-settings"] {
     left: 0;
     top: 0;
-    transform-origin: bottom left;
-    transform: rotateZ(90deg) translateX(-3rem);
 }
 
 label.open[for="offcanvas-history"] {
     right: 0;
     top: 0;
-    transform-origin: top right;
-    transform: rotateZ(-90deg) translateY(-3rem);
 }
 
 label.open[for="offcanvas-settings"]:hover {
