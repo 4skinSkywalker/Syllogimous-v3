@@ -443,30 +443,30 @@ function init() {
 }
 
 function wowFeedbackWrong(cb) {
-    feedbackWrong.style.transitionDuration = "0.5s";
+    feedbackWrong.style.transitionDuration = "0.7s";
     feedbackWrong.classList.add("active");
     setTimeout(() => {
         feedbackWrong.classList.remove("active");
         cb();
-    }, 1200);
+    }, 1500);
 }
 
 function wowFeedbackMissed(cb) {
-    feedbackMissed.style.transitionDuration = "0.5s";
+    feedbackMissed.style.transitionDuration = "0.7s";
     feedbackMissed.classList.add("active");
     setTimeout(() => {
         feedbackMissed.classList.remove("active");
         cb();
-    }, 1200);
+    }, 1500);
 }
 
 function wowFeedbackRight(cb) {
-    feedbackRight.style.transitionDuration = "0.5s";
+    feedbackRight.style.transitionDuration = "0.7s";
     feedbackRight.classList.add("active");
     setTimeout(() => {
         feedbackRight.classList.remove("active");
         cb();
-    }, 1200);
+    }, 1500);
 }
 
 function removeAppStateAndSave() {
