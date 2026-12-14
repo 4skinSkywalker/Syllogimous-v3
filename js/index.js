@@ -443,7 +443,8 @@ function init() {
 }
 
 function wowFeedbackWrong(cb) {
-    feedbackWrong.style.transitionDuration = "0.7s";
+    stopCountDown();
+    feedbackWrong.style.transitionDuration = "0.8s";
     feedbackWrong.classList.add("active");
     setTimeout(() => {
         feedbackWrong.classList.remove("active");
@@ -452,7 +453,7 @@ function wowFeedbackWrong(cb) {
 }
 
 function wowFeedbackMissed(cb) {
-    feedbackMissed.style.transitionDuration = "0.7s";
+    feedbackMissed.style.transitionDuration = "0.8s";
     feedbackMissed.classList.add("active");
     setTimeout(() => {
         feedbackMissed.classList.remove("active");
@@ -461,7 +462,8 @@ function wowFeedbackMissed(cb) {
 }
 
 function wowFeedbackRight(cb) {
-    feedbackRight.style.transitionDuration = "0.7s";
+    stopCountDown();
+    feedbackRight.style.transitionDuration = "0.8s";
     feedbackRight.classList.add("active");
     setTimeout(() => {
         feedbackRight.classList.remove("active");
