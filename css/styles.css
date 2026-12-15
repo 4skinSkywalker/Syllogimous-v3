@@ -562,16 +562,6 @@ button:not(:disabled):hover {
     margin: 4px 0;
 }
 
-.sign {
-    position: absolute;
-    bottom: 0.5em;
-    left: 50%;
-    transform: translateX(-50%);
-    font-family: "Metal Gear", serif;
-    color: #444;
-    text-decoration: none;
-}
-
 label.open[for="offcanvas-settings"],
 label.open[for="offcanvas-history"] {
     background-color: #0009;
