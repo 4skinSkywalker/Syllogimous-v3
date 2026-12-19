@@ -183,8 +183,12 @@ button:not(:disabled):hover {
 .main-view {
     align-content: center;
     align-items: center;
-    border: 4px solid #3c6c64;
-    box-shadow: 0 0 20px #4aa39a;
+    border: 1px solid #4aa39a55;
+    border-radius: 16px;
+    box-shadow:
+        0 0 0 1px #ffffff08 inset,
+        0 24px 60px -20px #000a,
+        0 0 80px -30px #4aa39a88;
     display: grid;
     height: 100%;
     letter-spacing: 0.1em;
@@ -305,18 +309,33 @@ button:not(:disabled):hover {
     width: 5rem;
 }
 
+.confirmation-button-true,
+.confirmation-button-false {
+    border: 1px solid #fff2!important;
+    border-radius: 10px!important;
+    transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+.confirmation-button-true:active,
+.confirmation-button-false:active {
+    transform: scale(0.97);
+}
+
 .confirmation-style-true {
-    background-color: #0a0!important;
+    background: linear-gradient(180deg, #1fa84a, #0f7a33)!important;
 }
 .confirmation-style-true:hover {
-    box-shadow: 0 3px 5px 0 #0a08!important;
+    box-shadow: 0 8px 24px -8px #1fd85f99!important;
+    filter: brightness(1.08);
+    transform: translateY(-1px);
 }
 
 .confirmation-style-false {
-    background-color: #a00!important;
+    background: linear-gradient(180deg, #d13a3a, #94211f)!important;
 }
 .confirmation-style-false:hover {
-    box-shadow: 0 3px 5px 0 #a008!important;
+    box-shadow: 0 8px 24px -8px #ff4d4d99!important;
+    filter: brightness(1.08);
+    transform: translateY(-1px);
 }
 
 .carousel {
