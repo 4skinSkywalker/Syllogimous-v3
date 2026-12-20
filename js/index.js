@@ -580,3 +580,26 @@ function createHQLI(question, answerUser) {
 load();
 switchButtonPositions();
 init();
+
+// Keyboard shortcuts: T = TRUE, F = FALSE
+document.addEventListener("keydown", evt => {
+    if (evt.ctrlKey || evt.metaKey || evt.altKey || evt.repeat) return;
+    const tag = evt.target.tagName;
+    if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+
+    const key = evt.key.toLowerCase();
+    if (key !== "t" && key !== "f") return;
+
+    const selector = key === "t"
+        ? ".confirmation-button-true"
+        : ".confirmation-button-false";
+
+    // Click the button that is currently visible and interactive
+    const button = [...document.querySelectorAll(selector)].find(b =>
+        b.offsetParent !== null &&
+        getComputedStyle(b).pointerEvents !== "none" &&
+        getComputedStyle(b.parentElement).pointerEvents !== "none" &&
+        getComputedStyle(b.parentElement).opacity !== "0"
+    );
+    if (button) button.click();
+});
