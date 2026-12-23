@@ -20,7 +20,6 @@ body { background: var(--hud-bg); color: var(--hud-text); font-family: Inter, "S
 .background-image { opacity: 1; filter: none; background-image: linear-gradient(90deg, rgba(9,13,17,.64), rgba(9,13,17,.93) 32%, rgba(9,13,17,.93) 68%, rgba(9,13,17,.64)), linear-gradient(0deg, rgba(9,13,17,.7), transparent 55%, rgba(9,13,17,.5)), url('../img/snake-background.jpg'); background-position: center; background-size: cover; }
 header.metal-gear { padding: 1.5rem 0 2.75rem; }
 header.metal-gear h1 { font-size: clamp(1.35rem, 3.2vw, 2.3rem); }
-header.metal-gear > span { color: var(--hud-muted); font: 600 .7rem/1.3 Inter, "Segoe UI", sans-serif; letter-spacing: .18em; text-transform: uppercase; }
 .metal-gear .v3 img { top: 35%; left: 53%; height: 4.5em; opacity: .7; }
 label.open[for="offcanvas-settings"], label.open[for="offcanvas-history"] { font: 600 .75rem/1.2 Inter, "Segoe UI", sans-serif; letter-spacing: .12em; color: var(--hud-text); background: #19313b; border: 1px solid #3c7280; transition: background var(--hud-fast), color var(--hud-fast), border-color var(--hud-fast); }
 label.open[for="offcanvas-settings"]:hover, label.open[for="offcanvas-history"]:hover { color: var(--hud-text); background: #244652; border-color: var(--hud-accent); text-shadow: none; }

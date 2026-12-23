@@ -10,8 +10,6 @@
     opacity: 1;
     height: unset;
     overflow: unset;
-    padding: 5em 0;
-    width: 800px;
 }
 
 .wcst-inner {
@@ -23,7 +21,6 @@
 
 .wcst-inner h2 {
     display: flex;
-    font-family: "Espionage", sans-serif;
     font-size: 1rem;
     letter-spacing: 0.15em;
     justify-content: space-between;
@@ -44,30 +41,15 @@
     max-height: 50vh;
     overflow-x: hidden;
     overflow-y: auto;
-    padding: 0.5rem;
     user-select: none;
 }
 
 .wcst-list-item {
     display: inline-block;
-    margin-right: .75em;
-    margin-bottom: .75em;
-    padding: .25em .75em;
-    border: 3px solid #ed7b;
     cursor: pointer;
 }
 
-.wcst-list-item--right {
-    background-color: #0f02;
-}
-
-.wcst-list-item--wrong {
-    background-color: #f002;
-}
-
 .dragging {
-    background-color: #222b;
-    border-color: #ed7;
     transform: scale(1.1);
 }
 
@@ -80,12 +62,10 @@
 }
 
 .wcst-resume__intro {
-    font-family: "Espionage", sans-serif;
     letter-spacing: 4px;
 }
 
 .wcst-resume__ruleset {
-    color: #eddb7e;
     font-size: 1.1rem;
     margin-bottom: 0.5rem;
 }

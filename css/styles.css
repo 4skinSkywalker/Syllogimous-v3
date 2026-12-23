@@ -1,18 +1,4 @@
 @font-face {
-    font-family: "MGS2";
-    font-style: normal;
-    font-weight: normal;
-    src: url("../fonts/MGS2.ttf") format("ttf");
-}
-
-@font-face {
-    font-family: "Espionage";
-    font-style: normal;
-    font-weight: normal;
-    src: url("../fonts/Espionage.woff") format("woff");
-}
-
-@font-face {
     font-family: "Metal Gear";
     font-style: normal;
     font-weight: normal;
@@ -59,7 +45,6 @@ body {
     height: 100vh;
     margin: 0;
     padding: 2em;
-    font-family: "MGS2", sans-serif;
     color: #fffff1;
     background-color: #111;
 }
@@ -231,7 +216,6 @@ button:not(:disabled):hover {
 }
 
 .metal-gear {
-    font-family: "Espionage", sans-serif;
     letter-spacing: 0.25em;
 }
 
@@ -275,14 +259,12 @@ button:not(:disabled):hover {
     align-items: center;
     background-color: #000a;
     display: flex;
-    font-family: "Espionage", sans-serif;
     gap: 1.25rem;
     justify-content: space-between;
     padding: .25rem .75rem;
 }
 .inline-input__inner {
     background-color: #111a;
-    font-family: "MGS2", sans-serif;
     padding: .25rem;
 }
 .inline-input__inner > input,
@@ -379,7 +361,6 @@ button:not(:disabled):hover {
 
 .carousel_display_label-wrapper h2, .display-inner h2 {
     display: flex;
-    font-family: "Espionage", sans-serif;
     font-size: 1rem;
     letter-spacing: 0.15em;
     justify-content: space-between;
@@ -762,10 +743,6 @@ input[type="checkbox"]:checked + .switch::after {
     padding: 0.5rem 2rem 0.5rem 0.5rem;
 }
 
-.hqli .inner > .hqli-premise:nth-child(even) {
-    background-color: #fff1;
-}
-
 .hqli-premises, .hqli-conclusion {
     margin-bottom: 4px;
 }
@@ -875,14 +852,6 @@ header.metal-gear h1 {
     letter-spacing: .16em;
     text-shadow: 0 2px 18px #000;
 }
-header.metal-gear > span {
-    display: block;
-    margin-top: .8rem;
-    color: var(--hud-accent);
-    font-size: .75rem;
-    letter-spacing: .25em;
-}
-
 label.open[for="offcanvas-settings"],
 label.open[for="offcanvas-history"] {
     color: var(--hud-accent);
