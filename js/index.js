@@ -48,6 +48,41 @@ const keySettingMapInverse = Object.entries(keySettingMap)
 carouselBackButton.addEventListener("click", carouselBack);
 carouselNextButton.addEventListener("click", carouselNext);
 
+// Keep the existing styled labels operable with a keyboard.
+document.querySelectorAll('label.open, label.offcanvas-close, label.switch').forEach(label => {
+    label.addEventListener('keydown', evt => {
+        if (evt.key !== 'Enter' && evt.key !== ' ') return;
+        evt.preventDefault();
+        label.click();
+    });
+});
+
+for (const name of ['settings', 'history']) {
+    const input = document.getElementById('offcanvas-' + name);
+    const panel = document.getElementById(name + '-panel');
+    const trigger = document.querySelector('label.open[for="offcanvas-' + name + '"]');
+    input.addEventListener('change', () => {
+        panel.inert = !input.checked;
+        trigger.setAttribute('aria-expanded', String(input.checked));
+        if (input.checked) panel.querySelector('.offcanvas-close').focus({ preventScroll: true });
+        else trigger.focus({ preventScroll: true });
+    });
+}
+
+function syncSettingSwitch(input) {
+    const label = input.nextElementSibling;
+    label.setAttribute('aria-checked', String(input.checked));
+}
+
+document.querySelectorAll('input[type="checkbox"] + label.switch').forEach(label => {
+    const input = label.previousElementSibling;
+    label.setAttribute('role', 'checkbox');
+    label.setAttribute('tabindex', '0');
+    label.setAttribute('aria-label', label.closest('.ctrl').querySelector('span').textContent.trim());
+    input.addEventListener('change', () => syncSettingSwitch(input));
+    syncSettingSwitch(input);
+});
+
 for (const key in keySettingMap) {
     const value = keySettingMap[key];
     const input = document.querySelector("#" + key);
@@ -578,6 +613,7 @@ function createHQLI(question, answerUser) {
 }
 
 load();
+document.querySelectorAll('input[type="checkbox"] + label.switch').forEach(label => syncSettingSwitch(label.previousElementSibling));
 switchButtonPositions();
 init();
 

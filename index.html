@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 	<head>
 		<!-- Google tag (gtag.js) -->
 		<script async src="https://www.googletagmanager.com/gtag/js?id=G-P15P45JRCD"></script>
@@ -12,7 +12,7 @@
 		</script>
 		<title>Syllogimous v3</title>
 		<meta charset="UTF-8">
-		<meta name="viewport" content="width=device-width, user-scalable=no">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<meta name="mobile-web-app-capable" content="yes">
 
 		<!-- ios support -->
@@ -31,58 +31,9 @@
 		<link rel="stylesheet" href="css/codec.css">
 		<link rel="stylesheet" href="css/wcst.css">
 		<link rel="stylesheet" href="css/styles.css">
+		<link rel="stylesheet" href="css/tactical.css">
 	</head>
 	<body>
-
-		<!-- <div class="incoming-call is-open">
-			<div class="incoming-call__inner">
-				<button class="incoming-call__box" onclick="openCodec();">CALL</button>
-				<p>Push to Open</p>
-			</div>
-		</div>
-
-		<div class="codec">
-			<div class="codec__grid">
-				<div class="codec__sender">
-					<img src="img/sender.PNG">
-				</div>
-				<div class="codec__frequency">
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-bar"></div>
-					<div class="codec__frequency-num">141.12</div>
-					<div class="codec__frequency-toolbar">
-						<span>MEM</span>
-						<span>TUNE</span>
-					</div>
-				</div>
-				<div class="codec__receiver">
-					<img src="img/receiver.PNG">
-				</div>
-				<div class="codec__message">
-					<span>Kept waiting, huh?</span>
-					<div class="codec__actions">
-						<button onclick="closeCodec();">Close</button>
-					</div>
-				</div>
-			</div>
-		</div> -->
-
 		<div class="feedback feedback--wrong">
 			<span>WRONG</span>
 			<div class="line"></div>
@@ -100,10 +51,8 @@
 
 		<div class="main-view">
 
-			<input id="offcanvas-settings"
-				   type="checkbox"
-				   hidden>
-			<div class="offcanvas offcanvas--left">
+			<input id="offcanvas-settings" type="checkbox" hidden>
+			<div id="settings-panel" class="offcanvas offcanvas--left" inert>
 				<div class="offcanvas-body ffmono">
 					<div style="direction: ltr;">
 
@@ -111,7 +60,7 @@
 							<div class="inline-input__outer">
 								Premises
 								<span class="inline-input__inner">
-									<input id="p-5" type="number" min="2" value="2" style="width: 5ch">qty
+									<input aria-label="Number of premises" id="p-5" type="number" min="2" value="2" style="width: 5ch">qty
 								</span>
 							</div>
 							<ul class="explainer">
@@ -213,7 +162,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-29" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Distinction timer in seconds" id="p-29" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -235,7 +184,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-30" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Comparison timer in seconds" id="p-30" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -257,7 +206,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-31" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Temporal timer in seconds" id="p-31" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -279,7 +228,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-32" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Syllogism timer in seconds" id="p-32" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -301,7 +250,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-34" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Space 2D timer in seconds" id="p-34" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -323,7 +272,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-35" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Space 3D timer in seconds" id="p-35" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -345,7 +294,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-36" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Space-Time timer in seconds" id="p-36" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -375,7 +324,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-33" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Analogy timer in seconds" id="p-33" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -461,7 +410,7 @@
 							<div class="inline-input__outer">
 								Depth
 								<span class="inline-input__inner">
-									<input id="p-17" type="number" min="0" value="1" max="8" style="width: 5ch">lvl
+									<input aria-label="Binary depth" id="p-17" type="number" min="0" value="1" max="8" style="width: 5ch">lvl
 								</span>
 							</div>
 							<ul class="explainer">
@@ -472,7 +421,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-37" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Binary timer in seconds" id="p-37" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -502,7 +451,7 @@
 							<div class="inline-input__outer">
 								Min Width
 								<span class="inline-input__inner">
-									<input id="p-21" type="number" min="2" value="2" max="4" style="width: 5ch">attr
+									<input aria-label="Sorting test minimum width" id="p-21" type="number" min="2" value="2" max="4" style="width: 5ch">attr
 								</span>
 							</div>
 							<ul class="explainer">
@@ -513,7 +462,7 @@
 							<div class="inline-input__outer">
 								Timer
 								<span class="inline-input__inner">
-									<input id="p-38" type="number" min="5" value="30" style="width: 6ch">sec
+									<input aria-label="Sorting test timer in seconds" id="p-38" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
@@ -527,29 +476,28 @@
 					</div>
 				</div>
 				<div class="offcanvas-side">
-					<label class="offcanvas-close" for="offcanvas-settings">✕</label>
+					<label class="offcanvas-close" for="offcanvas-settings" role="button" tabindex="0" aria-label="Close settings">✕</label>
 				</div>
 			</div>
 			<input id="offcanvas-history"
 				   type="checkbox"
 				   hidden>
-			<div class="offcanvas offcanvas--right">
+			<div id="history-panel" class="offcanvas offcanvas--right" inert>
 				<div class="offcanvas-side">
-					<label class="offcanvas-close" for="offcanvas-history">✕</label>
+					<label class="offcanvas-close" for="offcanvas-history" role="button" tabindex="0" aria-label="Close history">✕</label>
 				</div>
 				<div class="offcanvas-body ffmono" style="max-width: 320px;">
 					<div>All your questions, last to first.</div>
 					<div id="history-list" class="hql"></div>
 				</div>
 			</div>
-			<label class="open metal-gear" for="offcanvas-settings">SETTINGS</label>
-			<label class="open metal-gear" for="offcanvas-history">HISTORY</label>
+			<label class="open metal-gear" for="offcanvas-settings" role="button" tabindex="0" aria-controls="settings-panel" aria-expanded="false">SETTINGS</label>
+			<label class="open metal-gear" for="offcanvas-history" role="button" tabindex="0" aria-controls="history-panel" aria-expanded="false">HISTORY</label>
 
 			<div class="background-image"></div>
 
 			<header class="metal-gear">
-				<h1>Syllogimous <div class="v3"><img src="./img/metal-gear-fox.png">v3</div></h1>
-				<span>Definitive Relational Game</span>
+				<h1>Syllogimous <div class="v3"><img src="./img/metal-gear-fox.png" alt="">v3</div></h1>
 			</header>
 
 			<div class="timer-wrap">
@@ -559,7 +507,7 @@
 						class="inline-input__outer"
 						style="position: absolute; top: 0; transform: translate(12px, 12px);"
 					>
-						<span>Enable Timer</span>
+						<label for="timer-toggle">Enable Timer</label>
 						<input id="timer-toggle" type="checkbox">
 					</div>
 				</div>
