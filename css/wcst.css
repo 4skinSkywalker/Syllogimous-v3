@@ -89,3 +89,21 @@
     font-size: 1.1rem;
     margin-bottom: 0.5rem;
 }
+
+/* Sorting mode shares the main HUD tokens while keeping its visibility states. */
+.wcst-outer.visible {
+    width: min(100%, 800px);
+    padding: 2rem 0;
+}
+.wcst-list { gap: .75rem; padding: .5rem 0; }
+.wcst-list-item {
+    margin: 0;
+    padding: .5rem .75rem;
+    color: var(--hud-text, #e8f1e9);
+    background: var(--hud-panel-raised, #13282a);
+    border: 1px solid var(--hud-line, #315456);
+}
+.wcst-list-item--right { background: #18583d; border-color: var(--hud-good, #78dca5); }
+.wcst-list-item--wrong { background: #702d30; border-color: var(--hud-bad, #ff9290); }
+.dragging { background: var(--hud-panel-raised, #13282a); border-color: var(--hud-gold, #e4d28c); }
+.wcst-resume__ruleset { color: var(--hud-gold, #e4d28c); }
