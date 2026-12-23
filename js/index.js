@@ -76,9 +76,10 @@ function syncSettingSwitch(input) {
 
 document.querySelectorAll('input[type="checkbox"] + label.switch').forEach(label => {
     const input = label.previousElementSibling;
-    label.setAttribute('role', 'checkbox');
+    label.setAttribute('role', 'switch');
     label.setAttribute('tabindex', '0');
     label.setAttribute('aria-label', label.closest('.ctrl').querySelector('span').textContent.trim());
+    label.closest('.ctrl').querySelector('span').addEventListener('click', () => label.click());
     input.addEventListener('change', () => syncSettingSwitch(input));
     syncSettingSwitch(input);
 });
@@ -544,7 +545,7 @@ function checkIfFalse() {
 }
 
 function resetApp() {
-    const confirmed = confirm("Are you sure?");
+    const confirmed = confirm("Permanently delete your score, question history and settings from this browser? This cannot be undone.");
     if (confirmed) {
         localStorage.removeItem(localKey);
         window.location.reload();

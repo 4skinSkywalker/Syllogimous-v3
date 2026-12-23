@@ -276,7 +276,7 @@ function generateCards(length, minWidth, cb) {
 </div>
                     `;
                     const next = document.createElement('BUTTON');
-                    next.innerText = 'NEXT';
+                    next.innerHTML = '<span>NEXT</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" /></svg>';
                     next.onclick = cb;
                     wcstList.firstElementChild.appendChild(next)
                 }

@@ -54,10 +54,11 @@
 			<div id="settings-panel" class="offcanvas offcanvas--left" inert>
 				<div class="offcanvas-body ffmono">
 					<div style="direction: ltr;">
+						<h3 class="settings-section-title">Training setup</h3>
 
 						<div class="mb-2">
 							<div class="inline-input__outer">
-								Premises
+								<label for="p-5">Premises</label>
 								<span class="inline-input__inner">
 									<input aria-label="Number of premises" id="p-5" type="number" min="2" value="2" style="width: 5ch">qty
 								</span>
@@ -144,6 +145,7 @@
 							</ul>
 						</div>
 
+						<h3 class="settings-section-title">Question types</h3>
 						<div class="mb-1">
 							<div class="ctrl">
 								<div>
@@ -159,7 +161,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-29">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Distinction timer in seconds" id="p-29" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -181,7 +183,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-30">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Comparison timer in seconds" id="p-30" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -203,7 +205,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-31">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Temporal timer in seconds" id="p-31" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -225,7 +227,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-32">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Syllogism timer in seconds" id="p-32" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -247,7 +249,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-34">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Space 2D timer in seconds" id="p-34" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -269,7 +271,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-35">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Space 3D timer in seconds" id="p-35" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -291,7 +293,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-36">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Space-Time timer in seconds" id="p-36" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -321,7 +323,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-33">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Analogy timer in seconds" id="p-33" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -407,7 +409,7 @@
 						</div>
 						<div class="mb-1" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Depth
+								<label for="p-17">Depth</label>
 								<span class="inline-input__inner">
 									<input aria-label="Binary depth" id="p-17" type="number" min="0" value="1" max="8" style="width: 5ch">lvl
 								</span>
@@ -418,7 +420,7 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-37">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Binary timer in seconds" id="p-37" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
@@ -448,7 +450,7 @@
 						</div>
 						<div class="mb-1" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Min Width
+								<label for="p-21">Min Width</label>
 								<span class="inline-input__inner">
 									<input aria-label="Sorting test minimum width" id="p-21" type="number" min="2" value="2" max="4" style="width: 5ch">attr
 								</span>
@@ -459,19 +461,18 @@
 						</div>
 						<div class="mb-2" style="margin-left: 2rem;">
 							<div class="inline-input__outer">
-								Timer
+								<label for="p-38">Timer</label>
 								<span class="inline-input__inner">
 									<input aria-label="Sorting test timer in seconds" id="p-38" type="number" min="5" value="30" style="width: 6ch">sec
 								</span>
 							</div>
 						</div>
 
-						<div>
-							<button onclick="resetApp()">Reset App</button>
-							<ul class="explainer">
-								<li>Resets score, history and settings</li>
-							</ul>
-						</div>
+						<section class="settings-danger" aria-labelledby="reset-heading">
+							<h3 id="reset-heading">Reset data</h3>
+							<p id="reset-description">Permanently deletes your score, question history and settings from this browser. This cannot be undone.</p>
+							<button class="settings-danger__button" type="button" aria-describedby="reset-description" onclick="resetApp()">Reset app data</button>
+						</section>
 					</div>
 				</div>
 				<div class="offcanvas-side">
@@ -530,8 +531,8 @@
 						</div>
 					</div>
 					<div class="carousel_controls">
-						<button id="carousel-back" disabled>Back</button>
-						<button id="carousel-next">Next</button>
+						<button id="carousel-back" disabled><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" /></svg><span>BACK</span></button>
+						<button id="carousel-next"><span>NEXT</span><svg aria-hidden="true" viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" /></svg></button>
 					</div>
 					<div class="confirmation-buttons" style="opacity: 0">
 						<button
